@@ -1,0 +1,7 @@
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "link-args=-NODEBUG:IMPLIB:C:\\Users\\user\\AppData\\Local\\Temp\\opencode\\yt-widget.lib"]
+
+# Add the path to the lib crate for linking
+[env]
+TAURI_DEBUG = ["1"]
+TAURI_ANDROID_NDK_VERSION = ""

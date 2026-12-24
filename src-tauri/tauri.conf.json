@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "identifier": "com.yandex.widget",
+  "version": "1.0.0",
+  "build": {
+    "beforeBuildCommand": "",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": ""
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "🎵 Yandex Music Widget",
+        "width": 300,
+        "height": 420,
+        "resizable": false,
+        "alwaysOnTop": true,
+        "decorations": true,
+        "transparent": true,
+        "minWidth": 280,
+        "minHeight": 350,
+        "maxWidth": null,
+        "maxHeight": null,
+        "fullscreen": false,
+        "center": true,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": null,
+      "dangerousWebviewOptions": {
+        "additionalBrowserArgs": [
+          "--disable-web-security",
+          "--enable-features=CrossOriginCpuIdle,CrossOriginIsolated"
+        ]
+      }
+    },
+    "windows": [
+      {
+        "title": "🎵 Yandex Music Widget",
+        "width": 300,
+        "height": 420,
+        "resizable": false,
+        "alwaysOnTop": true,
+        "decorations": true,
+        "transparent": true,
+        "minWidth": 280,
+        "minHeight": 350,
+        "maxWidth": null,
+        "maxHeight": null,
+        "fullscreen": false,
+        "center": true,
+        "visible": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "icon": [
+      "icons/icon.svg"
+    ],
+    "identifier": "com.yandex.widget",
+    "targets": ["msi"],
+    "windows": {
+      "wix": {}
+    }
+  },
+  "plugins": {
+    "window-state": {}
+  }
+}

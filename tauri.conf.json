@@ -1,0 +1,123 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "identifier": "com.yandex.widget",
+    "targets": ["msi"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "wix": {
+        "uuid": "",
+        "language": 1033,
+        "license": ""
+      }
+    },
+    "activeWindow": null,
+    "category": "AudioVideo",
+    "shortDescription": "Yandex Music Desktop Widget with Equalizer Visualization",
+    "longDescription": "A beautiful Yandex Music widget for Windows desktop. Shows the currently playing track, allows seek control, and features a real-time equalizer animation.",
+    "copyright": "",
+    "creator": {
+      "name": "Your Name",
+      "email": ""
+    },
+    "files": [],
+    "resources": [],
+    "externalBin": [],
+    "targetsOptions": {
+      "msi": {
+        "archs": ["x86"],
+        "language": 1033,
+        "license": "",
+        "outPath": ""
+      }
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "menu": null,
+    "publisher": "",
+    "version": "1.0.0",
+    "win32manifest": {
+      "type": "MSI",
+      "attributes": [
+        "TurnOffMsiLastExitCode"
+      ]
+    }
+  },
+  "build": {
+    "beforeBuildCommand": "",
+    "beforeBuildCommandArguments": [],
+    "beforeBuildScript": "",
+    "beforeBundleCommand": "",
+    "beforeBundleCommandArguments": [],
+    "beforeBundleScript": "",
+    "devPath": "../public",
+    "distDir": "./../build"
+  },
+  "bundle": {
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ]
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "🎵 Yandex Music Widget",
+        "width": 300,
+        "height": 420,
+        "resizable": false,
+        "alwaysOnTop": true,
+        "decorations": true,
+        "transparent": true,
+        "minWidth": 280,
+        "minHeight": 350,
+        "maxWidth": null,
+        "maxHeight": null,
+        "fullscreen": false,
+        "center": true,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": null,
+      "dangerousWebviewOptions": {
+        "additionalBrowserArgs": [
+          "--disable-web-security",
+          "--enable-features=CrossOriginCpuIdle,CrossOriginIsolated"
+        ]
+      }
+    },
+    "windows": [
+      {
+        "title": "🎵 Yandex Music Widget",
+        "width": 300,
+        "height": 420,
+        "resizable": false,
+        "alwaysOnTop": true,
+        "decorations": true,
+        "transparent": true,
+        "minWidth": 280,
+        "minHeight": 350,
+        "maxWidth": null,
+        "maxHeight": null,
+        "fullscreen": false,
+        "center": true,
+        "visible": true
+      }
+    ]
+  },
+  "plugins": {
+    "window-state": {}
+  }
+}

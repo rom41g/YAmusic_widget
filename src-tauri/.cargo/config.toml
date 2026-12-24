@@ -1,0 +1,5 @@
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "link-args=-NODEBUG:IMPLIB:C:\\Users\\user\\AppData\\Local\\Temp\\opencode\\yt-widget.lib"]
+
+[build]
+target = "x86_64-pc-windows-msvc"
